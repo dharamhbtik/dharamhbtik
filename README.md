@@ -1,29 +1,107 @@
-### Hi there 👋 Thank You for visiting my profile
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-5C2D91?style=for-the-badge)
+![.NET MAUI](https://img.shields.io/badge/.NET%20MAUI-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
+![ASP.NET Web API](https://img.shields.io/badge/ASP.NET%20Web%20API-5C2D91?style=for-the-badge\&logo=dotnet\&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Xamarin](https://img.shields.io/badge/Xamarin-3498DB?style=for-the-badge&logo=xamarin&logoColor=white)
+![Windows Forms](https://img.shields.io/badge/Windows%20Forms-0078D6?style=for-the-badge\&logo=windows\&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-5C2D91?style=for-the-badge\&logo=dotnet\&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge\&logo=visualstudio\&logoColor=white)
+![Crystal Reports](https://img.shields.io/badge/Crystal%20Reports-0099CC?style=for-the-badge\&logo=sap\&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge\&logo=apple\&logoColor=white)
 
-<!--**dharamhbtik/dharamhbtik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.-->
-<p align="center">
-	<a href="https://twitter.com/updateyourskill"><img src="imgs/twitter.svg" alt="Twitter"></a>
-	<a href="https://github.com/dharamhbtik"><img src="imgs/github.svg" alt="GitHub"></a>
-	<a href="https://www.linkedin.com/in/kumardh"><img src="imgs/linkedin.svg" alt="LinkedIn"></a>
-	<a href="https://dharamhbtik.github.io/"><img src="imgs/cv.svg" alt="Curriculum Vitae"></a>
-</p>
+# Hi, I'm Dharmendra Kumar
 
-An experienced, enthusiastic team leader capable of high-quality results in a highly technical field, seeking a technically challenging and responsible job in the area of software development, which allows the pursuit of career advancement and expands my knowledge.
+Senior Software Engineer specializing in **.NET architecture, cross-platform mobile development, and enterprise software systems**.
 
-**Specialties:** CMMI V2.0, C#, VB.NET, ASP.NET, MSSQL SERVER, SQL, PL/SQL, Telerik Rad Controls, Infragistics Ultra Win Controls, jQuery, JavaScript, HTML, XML, WinForms, WPF, WCF, Web API, Xamarin.Forms, Koltin, Android, iOS, Windows Phone, IONIC Framework, Crystal Reports, Vue
+I design and build **scalable backend systems, enterprise desktop platforms, and cross-platform mobile applications** using modern Microsoft and mobile development technologies.
 
-- 🔭 I’m currently working on .Net framework and Xamarin forms, Xamarin to MAUI Migrations
-- 🌱 I’m currently learning  Andorid development using Android Studio, Kotlin , and Flutter
-- 👯 I’m looking to collaborate on android and iOS project
-- 🤔 I’m looking for help with iOS development using Swift
-- 💬 Ask me about .Net (web, Windows and Mobile)
-- 📫 How to reach me: ping me on skype or email me on dharmendra.hbti@hotmail.com
+---
 
-- ⚡ Fun fact: checking is there is any :( 
+## 🔧 Core Expertise
 
-[![Dharmendra's GitHub stats](https://github-readme-stats.vercel.app/api?username=dharamhbtik&count_private=true&show_icons=true&theme=radical)](https://github.com/dharamhbtik/github-readme-stats)
+### Backend & Enterprise Development
+- .NET / .NET Framework
+- ASP.NET / Web API
+- C#
+- Microservices Architecture
+- REST APIs
+- MSSQL Server / SQL / PL-SQL
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dharamhbtik&layout=compact)](https://github.com/dharamhbtik/github-readme-stats)
+### Desktop Development
+- WinForms
+- WPF
+- Enterprise UI frameworks (Telerik, Infragistics)
 
-![Visitor Count](https://profile-counter.glitch.me/dharamhbtik/count.svg)
+### Mobile Development
+- Xamarin.Forms
+- .NET MAUI Migration
+- Android Development (Kotlin)
+- Cross-platform architecture
+
+### Frontend
+- JavaScript
+- jQuery
+- Vue.js
+- HTML / XML
+
+### Enterprise & Tools
+- CMMI V2.0
+- Crystal Reports
+- API integrations
+- Legacy system modernization
+
+---
+
+## 🚀 Current Focus
+
+- Migrating **Xamarin applications to .NET MAUI**
+- Building **modern mobile architectures**
+- Learning and building with **Kotlin and Flutter**
+- Improving **mobile performance and cross-platform maintainability**
+
+---
+
+## 💡 What I Work On
+
+- Enterprise software platforms  
+- Financial and business process systems  
+- Cross-platform mobile applications  
+- API-driven architectures  
+- Legacy system modernization in the .NET ecosystem  
+
+---
+
+## 🤝 Collaboration
+
+Interested in collaborating on:
+
+- Android development projects
+- Cross-platform mobile solutions
+- .NET backend services
+- Enterprise application architecture
+
+---
+
+## 📫 Contact
+
+- LinkedIn: https://www.linkedin.com/in/kumardh  
+- GitHub: https://github.com/dharamhbtik  
+- Website / CV: https://dharamhbtik.github.io/  
+
+---
+
+## 📊 GitHub Stats
+
+![Dharmendra's GitHub stats](https://github-readme-stats.vercel.app/api?username=dharamhbtik&count_private=true&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dharamhbtik&layout=compact)
+
+
 
