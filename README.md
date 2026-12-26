@@ -15,7 +15,7 @@ I design and build enterprise platforms, microservices and cross-platform apps w
 ## Featured work
 
 - [MauiSensorKit](https://github.com/dharamhbtik/MauiSensorKit) — .NET MAUI sensor toolkit
-- [InventoryManagementSystem](https://github.com/dharamhbtik/InventoryManagementSystem) — .NET inventory system
+- [Inventory-Management-System](https://github.com/dharamhbtik/Inventory-Management-System) — .NET inventory system
 - [dotnet-maui-workshop](https://github.com/dharamhbtik/dotnet-maui-workshop) — hands-on .NET MAUI workshop
 - [Xamarin-to-MAUI-AI-Skills](https://github.com/dharamhbtik/Xamarin-to-MAUI-AI-Skills) — AI-assisted Xamarin to .NET MAUI migration
 - [code-graph-mcp](https://github.com/dharamhbtik/code-graph-mcp) — code graph tooling for AI agents
